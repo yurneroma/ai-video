@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:api.github.com)",
+      "Bash(curl:*)",
+      "Bash(mkdir -p /tmp/director_ai_files)",
+      "Read(//tmp/**)",
+      "Bash(python:*)",
+      "Bash(lsof:*)",
+      "Bash(kill 30665:*)",
+      "Bash(do:*)",
+      "WebSearch",
+      "WebFetch(domain:docs.siliconflow.cn)",
+      "WebFetch(domain:docs.siliconflow.com)",
+      "Bash(export:*)",
+      "Bash(ls:*)",
+      "Bash(python3:*)"
+    ]
+  }
+}
